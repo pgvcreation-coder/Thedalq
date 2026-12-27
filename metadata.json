@@ -1,0 +1,8 @@
+{
+  "name": "Remix தேடல் (Thedal)",
+  "description": "தேடல் அறிவியல் மற்றும் பதிப்பகம் — தமிழ் அறிவியல் கட்டுரைகள், சஞ்சிகைகள், நிகழ்வுகள் மற்றும் தொடர்புகள்.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

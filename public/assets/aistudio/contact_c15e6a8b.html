@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>தேடல் — தொடர்புகள் (Contact Us)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">தே</span>
+        <span>
+          <span class="brand-title">தேடல்</span><br>
+          <span class="brand-sub">அறிவியல் மற்றும் பதிப்பகம்</span>
+        </span>
+      </a>
+      <nav class="nav-links" aria-label="முதன்மை வழிசெலுத்தல்">
+        <a class="nav-link" href="index.html">முகப்பு</a>
+        <a class="nav-link" href="articles.html">கட்டுரைகள்</a>
+        <a class="nav-link" href="publications.html">வெளியீடுகள்</a>
+        <a class="nav-link" href="media.html">நிகழ்வுகள்</a>
+        <a class="nav-link active" href="contact.html">தொடர்புகள்</a>
+      </nav>
+      <span class="lang-tag">தமிழ்</span>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <h1 class="page-title">தொடர்புகள் (Contact Us)</h1>
+      <p class="section-sub">கட்டுரைகள், வெளியீடுகள் மற்றும் நிகழ்வுகள் தொடர்பாக எங்களைத் தொடர்பு கொள்ளவும்</p>
+
+      <section class="founder-box reveal" style="margin-top:24px;">
+        <img
+          src="founder.jpg"
+          alt="MACM. Jahani — Founder, Thedal"
+          class="founder-photo"
+        >
+        <div>
+          <span class="badge">நிறுவனர் (Founder)</span>
+          <h2 style="margin:8px 0 6px;font-size:22px;">MACM. Jahani</h2>
+          <p class="section-sub" style="margin:0 0 12px;">
+            தேடல் (Thedal) அறிவியல் மற்றும் பதிப்பகத்தின் நிறுவனர்.
+          </p>
+          <ul class="contact-list">
+            <li><strong>Email:</strong> <a href="mailto:officialtheidal@gmail.com">officialtheidal@gmail.com</a></li>
+            <li><strong>Phone:</strong> <a href="tel:0771677437">0771677437</a></li>
+            <li><strong>Location:</strong> 132/1 kaburady road kattankudy 1 batticaloa eastern province sri lanka</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="card reveal" style="margin-top:24px;">
+        <div class="card-body" style="padding:24px;gap:14px;">
+          <h2 style="margin:0;font-size:20px;">செய்தி அனுப்ப (Send a Message)</h2>
+          <form id="contactForm" class="contact-form">
+            <div class="form-row">
+              <label>
+                உங்கள் பெயர்
+                <input type="text" id="senderName" required placeholder="பெயர்">
+              </label>
+              <label>
+                மின்னஞ்சல் (Email)
+                <input type="email" id="senderEmail" required placeholder="name@example.com">
+              </label>
+            </div>
+            <label>
+              செய்தி
+              <textarea id="senderMessage" rows="4" required placeholder="உங்கள் கேள்வி அல்லது கட்டுரை விவரம்..."></textarea>
+            </label>
+            <div class="btn-row">
+              <button type="submit" class="btn btn-primary">Email வழியாக அனுப்பு</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 தேடல் (Thedal) — Founder: MACM. Jahani</span>
+      <span>
+        <a href="mailto:officialtheidal@gmail.com">officialtheidal@gmail.com</a> •
+        <a href="tel:0771677437">0771677437</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
